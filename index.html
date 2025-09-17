@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrackThisOS Terminal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="terminal-container">
+        <div class="terminal-header">
+            <div class="window-controls">
+                <span class="control close"></span>
+                <span class="control minimize"></span>
+                <span class="control maximize"></span>
+            </div>
+            <div class="terminal-title">Terminal - TrackThisOS</div>
+        </div>
+        
+        <div class="terminal-body">
+            <div class="terminal-content" id="terminal-content">
+                <div class="system-info">
+                    <div class="os-banner">
+                        ████████╗██████╗  █████╗  ██████╗██╗  ██╗████████╗██╗  ██╗██╗███████╗ ██████╗ ███████╗
+                        ╚══██╔══╝██╔══██╗██╔══██╗██╔════╝██║ ██╔╝╚══██╔══╝██║  ██║██║██╔════╝██╔═══██╗██╔════╝
+                           ██║   ██████╔╝███████║██║     █████╔╝    ██║   ███████║██║███████╗██║   ██║███████╗
+                           ██║   ██╔══██╗██╔══██║██║     ██╔═██╗    ██║   ██╔══██║██║╚════██║██║   ██║╚════██║
+                           ██║   ██║  ██║██║  ██║╚██████╗██║  ██╗   ██║   ██║  ██║██║███████║╚██████╔╝███████║
+                           ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝╚═╝╚══════╝ ╚═════╝ ╚══════╝
+                    </div>
+                    <div class="welcome-text">
+                        <p>Welcome to TrackThisOS v2.1.4 LTS (Backend Developer Edition)</p>
+                        <p>* Documentation: <span class="highlight">https://trackthisos.vercel.app</span></p>
+                        <p>* Management: <span class="highlight">https://landscape.canonical.com</span></p>
+                        <p>* Support: <span class="highlight">https://ubuntu.com/advantage</span></p>
+                        <br>
+                        <p>System information as of $(date)</p>
+                        <p>System load: <span class="highlight">0.08</span> Processes: <span class="highlight">142</span> Usage of /: <span class="highlight">23.1%</span> of 15.76GB</p>
+                        <p>Memory usage: <span class="highlight">15%</span> Swap usage: <span class="highlight">0%</span> Users logged in: <span class="highlight">1</span></p>
+                        <br>
+                        <p class="help-text">Type '<span class="command">help</span>' or '<span class="command">-help</span>' to see available commands.</p>
+                        <br>
+                    </div>
+                </div>
+                
+                <div class="output" id="output"></div>
+            </div>
+            
+            <div class="input-line">
+                <span class="prompt">jxthxnxs@trackthisos:~$ </span>
+                <input type="text" id="command-input" class="command-input" autocomplete="off" spellcheck="false">
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

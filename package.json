@@ -1,0 +1,28 @@
+{
+  "name": "trackthis-terminal-website",
+  "version": "1.0.0",
+  "description": "A terminal-style portfolio website embracing the backend developer stereotype",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve -s . -l 3000",
+    "build": "echo 'No build step required for static site'",
+    "start": "npx serve -s . -l 8080"
+  },
+  "devDependencies": {
+    "serve": "^14.2.1"
+  },
+  "keywords": [
+    "portfolio",
+    "terminal",
+    "backend",
+    "developer",
+    "linux",
+    "mint"
+  ],
+  "author": "jxthxnxs",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JxThxNxs/jxthxnxswebisite"
+  }
+}
